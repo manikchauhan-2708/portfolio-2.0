@@ -1,0 +1,102 @@
+/* Google Font */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* Header */
+header {
+  background-color: #d77214;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Navigation */
+nav {
+  margin-top: 10px;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  display: inline-block;
+}
+nav a:hover {
+  background-color: #17580b;
+  border-radius: 5px;
+}
+
+/* Sections */
+section {
+  background: white;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(156, 12, 12, 0.1);
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+th, td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+th {
+  background-color: #56083d;
+  color: white;
+}
+tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+/* Button */
+button {
+  background-color: #0c689d;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #04131a;
+}
+
+/* Back to Top Button */
+#top-btn {
+  position: relative;
+  bottom: 20px;
+  right: 20px;
+  display: inline-block;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background-color: #d77214;
+  color: white;
+  padding: 10px;
+}
+
+/* profile image */
+.profile-image {
+  width: 450px;
+  height: 450px;
+  border-radius: 100%;
+  object-fit: cover;
+  display: block;
+  margin: 20px auto;  /* centers horizontally */
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+p {
+  text-align: center;
+}
